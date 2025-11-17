@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrologer Form</title>
+
+    <style>
+        body {
+            background-color: #7b2f2f; 
+            color: #f3e9db;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Georgia, serif;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            width: 350px;
+            border-radius: 15px;
+            border: 1px solid #f3e9db;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+
+        label {
+            font-size: 18px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            margin-bottom: 15px;
+            outline: none;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #f3e9db;
+            color: #7b2f2f;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #fff;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <form id="form">
+        <div class="card">
+            <h1>Astrologer</h1>
+
+            <label>Name:</label>
+            <input type="text" id="name">
+
+            <label>SirName:</label>
+            <input type="text" id="sirname">
+
+            <label>Birth Date:</label>
+            <input type="number" id="birthdate">
+
+            <label>Birth Month:</label>
+            <input type="number" id="birthmonth">
+
+            <label>Birth Year:</label>
+            <input type="number" id="birthyear">
+
+            <button type="submit" id="submit">Know Your Future</button>
+<div id="result">
+    Result:
+</div>
+            
+        </div>
+    </form>
+
+</body>
+<script src="script.js"></script>
+</html>
